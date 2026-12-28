@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Bytely</title>
+<style>
+body{margin:8vh auto;padding:0 6vw;max-width:32rem;font:1rem/1.5 system-ui;color:#172c36;background:#f6f8f6}
+h1{font-size:clamp(2rem,7vw,3rem);letter-spacing:-.045em;margin:.4em 0}
+strong{color:#116654}label{display:block;margin:1rem 0}
+input,select,textarea,button{display:block;width:100%;box-sizing:border-box;padding:.75rem;margin-top:.25rem;border:1px solid #869491;border-radius:.4rem;font:inherit;background:white}
+button{background:#116654;color:white;cursor:pointer}button:disabled{opacity:.6}
+</style>
+<main>
+<strong>Bytely</strong>
+<h1>Tell us about your project</h1>
+<form method="post" action="/api/contact">
+<label>How can we help?<select name="kind"><option value="contact">General enquiry</option><option value="quote">Request a quote</option></select></label>
+<label>Name<input name="name" autocomplete="name" maxlength="100" required></label>
+<label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+<label>Project details<textarea name="message" rows="5" maxlength="4000" required></textarea></label>
+<button>Send enquiry</button>
+<p role="status"></p>
+</form>
+</main>
+<script src="/form.js" defer></script>
+</html>

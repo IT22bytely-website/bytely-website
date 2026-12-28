@@ -1,0 +1,7 @@
+{
+  "name": "bytely-web",
+  "private": true,
+  "scripts": {
+    "build": "node --check src/form.js && node -e \"require('node:fs').cpSync('src','dist',{recursive:true})\""
+  }
+}
