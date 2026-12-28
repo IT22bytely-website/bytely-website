@@ -1,0 +1,28 @@
+name: Deploy Bytely
+on:
+  pull_request:
+    branches: [main]
+    types: [closed]
+permissions:
+  contents: read
+concurrency: production
+jobs:
+  release:
+    if: github.event.pull_request.merged == true && vars.DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm --prefix backend ci
+      - run: npm --prefix backend run lint && npm --prefix backend run typecheck && npm --prefix backend test
+      - run: npm --prefix frontend run build
+      - name: Request a combined frontend and API release
+        env:
+          HOOK: ${{ secrets.DEPLOY_HOOK_URL }}
+        run: |
+          test -n "$HOOK"
+          curl --fail --silent --show-error --max-time 30 --proto '=https' \
+            --request POST --data-urlencode "ref=$GITHUB_SHA" "$HOOK" >/dev/null
