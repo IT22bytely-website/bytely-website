@@ -12,10 +12,10 @@ Keep passwords, API keys and `.env` files out of Git.
 
 ## Team access
 
-Invitation status as of 29 December 2026.
+Invitation status as of 2 January 2027.
 
 | Status | GitHub accounts |
 | --- | --- |
 | Owner and reviewer | [@IT22bytely-website](https://github.com/IT22bytely-website) |
-| Accepted (4) | [@bobo909-9](https://github.com/bobo909-9), [@Gunnzo](https://github.com/Gunnzo), [@Njabulo-Shabangu](https://github.com/Njabulo-Shabangu), [@zenaninkosikho](https://github.com/zenaninkosikho) |
-| Pending (3) | [@Obakeng-Pedinyane](https://github.com/Obakeng-Pedinyane), [@SobaMask3](https://github.com/SobaMask3), [@szwanne](https://github.com/szwanne) |
+| Accepted (5) | [@bobo909-9](https://github.com/bobo909-9), [@Gunnzo](https://github.com/Gunnzo), [@Njabulo-Shabangu](https://github.com/Njabulo-Shabangu), [@szwanne](https://github.com/szwanne), [@zenaninkosikho](https://github.com/zenaninkosikho) |
+| Pending (2) | [@Obakeng-Pedinyane](https://github.com/Obakeng-Pedinyane), [@SobaMask3](https://github.com/SobaMask3) |
